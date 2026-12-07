@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="45%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#451A03"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sbg)"/>
+  <ellipse cx="400" cy="438" rx="160" ry="18" fill="#0F172A" opacity="0.16"/>
+  <!-- Pedestal -->
+  <rect x="305" y="370" width="190" height="64" rx="4" fill="#1E293B"/>
+  <rect x="295" y="362" width="210" height="14" rx="3" fill="#334155"/>
+  <!-- Abstract Bronze Ribbon Sculpture -->
+  <path d="M355 362 C290 290 295 160 390 95 C475 40 535 120 485 195 C445 255 360 225 385 165 C405 120 465 145 450 220 C435 295 495 315 445 362 Z" fill="url(#bronze)" stroke="#78350F" stroke-width="3"/>
+  <circle cx="405" cy="185" r="24" fill="#F8FAFC" opacity="0.22"/>
+</svg>

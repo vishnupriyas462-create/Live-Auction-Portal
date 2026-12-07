@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF2F2"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#kbg)"/>
+  <ellipse cx="400" cy="400" rx="250" ry="22" fill="#0F172A" opacity="0.14"/>
+  <!-- Sneaker Silhouette -->
+  <g transform="translate(150 115)">
+    <!-- Sole -->
+    <path d="M40 245 L465 245 C485 245 495 225 480 212 L42 212 C28 212 24 245 40 245 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+    <path d="M42 245 L468 245 L462 258 L48 258 Z" fill="#DC2626"/>
+    <!-- Upper Body -->
+    <path d="M45 212 L62 118 L125 62 L215 110 L325 148 C395 162 465 176 480 212 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+    <!-- Red Overlays -->
+    <path d="M45 212 L62 118 L145 125 L115 212 Z" fill="#DC2626"/>
+    <path d="M350 155 C415 168 468 180 480 212 L345 212 Z" fill="#DC2626"/>
+    <path d="M125 62 L205 104 L180 128 L105 90 Z" fill="#0F172A"/>
+    <!-- Signature Swoop -->
+    <path d="M150 175 C215 190 295 168 355 135 C305 182 220 208 145 190 Z" fill="#0F172A"/>
+    <!-- Laces -->
+    <line x1="215" y1="115" x2="245" y2="105" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+    <line x1="242" y1="126" x2="272" y2="116" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+    <line x1="270" y1="138" x2="300" y2="128" stroke="#0F172A" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

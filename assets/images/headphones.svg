@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#hbg)"/>
+  <ellipse cx="400" cy="425" rx="185" ry="20" fill="#0F172A" opacity="0.14"/>
+  <!-- Headband -->
+  <path d="M245 265 C245 100 555 100 555 265" fill="none" stroke="#1E293B" stroke-width="26" stroke-linecap="round"/>
+  <path d="M265 250 C265 118 535 118 535 250" fill="none" stroke="#DC2626" stroke-width="6" stroke-linecap="round"/>
+  <!-- Metal Yokes -->
+  <rect x="234" y="245" width="16" height="62" rx="6" fill="#CBD5E1" stroke="#64748B" stroke-width="2"/>
+  <rect x="550" y="245" width="16" height="62" rx="6" fill="#CBD5E1" stroke="#64748B" stroke-width="2"/>
+  <!-- Left Earcup -->
+  <rect x="242" y="265" width="46" height="126" rx="22" fill="#0F172A"/>
+  <ellipse cx="234" cy="328" rx="34" ry="58" fill="url(#cup)" stroke="#94A3B8" stroke-width="4"/>
+  <ellipse cx="234" cy="328" rx="16" ry="30" fill="#DC2626" opacity="0.85"/>
+  <!-- Right Earcup -->
+  <rect x="512" y="265" width="46" height="126" rx="22" fill="#0F172A"/>
+  <ellipse cx="566" cy="328" rx="34" ry="58" fill="url(#cup)" stroke="#94A3B8" stroke-width="4"/>
+  <ellipse cx="566" cy="328" rx="16" ry="30" fill="#DC2626" opacity="0.85"/>
+</svg>

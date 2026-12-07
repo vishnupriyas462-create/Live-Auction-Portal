@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="jbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF2F2"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#A16207"/>
+    </linearGradient>
+    <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCA5A5"/>
+      <stop offset="45%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#jbg)"/>
+  <ellipse cx="400" cy="405" rx="170" ry="20" fill="#0F172A" opacity="0.14"/>
+  <!-- Gold Ring Band -->
+  <ellipse cx="400" cy="300" rx="125" ry="95" fill="none" stroke="url(#gold)" stroke-width="28"/>
+  <ellipse cx="400" cy="296" rx="112" ry="82" fill="none" stroke="#FEF9C3" stroke-width="4" opacity="0.7"/>
+  <!-- Setting Prongs -->
+  <path d="M350 205 L368 155 L432 155 L450 205 Z" fill="url(#gold)"/>
+  <!-- Emerald-Cut Ruby Gem -->
+  <polygon points="355,130 445,130 470,165 445,200 355,200 330,165" fill="url(#ruby)" stroke="#7F1D1D" stroke-width="3"/>
+  <polygon points="370,145 430,145 445,165 430,185 370,185 355,165" fill="#EF4444" opacity="0.7"/>
+  <!-- Sparkles -->
+  <path d="M295 110 L300 124 L314 129 L300 134 L295 148 L290 134 L276 129 L290 124 Z" fill="#FFFFFF"/>
+  <path d="M510 105 L514 115 L524 119 L514 123 L510 133 L506 123 L496 119 L506 115 Z" fill="#FFFFFF"/>
+</svg>

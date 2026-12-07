@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="vase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#abg)"/>
+  <ellipse cx="400" cy="430" rx="140" ry="18" fill="#0F172A" opacity="0.15"/>
+  <!-- Porcelain Vase Silhouette -->
+  <path d="M355 95 L445 95 C445 125 425 140 432 165 C470 210 490 275 465 355 C450 400 440 420 440 420 L360 420 C360 420 350 400 335 355 C310 275 330 210 368 165 C375 140 355 125 355 95 Z" fill="url(#vase)" stroke="#64748B" stroke-width="3"/>
+  <!-- Rim -->
+  <ellipse cx="400" cy="95" rx="48" ry="10" fill="#DC2626"/>
+  <!-- Cobalt & Crimson Motif -->
+  <path d="M335 255 Q400 285 465 255" fill="none" stroke="#DC2626" stroke-width="6"/>
+  <path d="M342 325 Q400 355 458 325" fill="none" stroke="#1E3A8A" stroke-width="5"/>
+  <circle cx="400" cy="292" r="24" fill="none" stroke="#1E3A8A" stroke-width="4"/>
+  <circle cx="400" cy="292" r="10" fill="#DC2626"/>
+</svg>
